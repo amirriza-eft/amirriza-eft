@@ -1,16 +1,16 @@
-## Hi there 👋
+# Amir Reza
 
-<!--
-**amirriza-eft/amirriza-eft** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Web Developer | Backend-Focused
 
-Here are some ideas to get you started:
+I'm a web developer primarily focused on backend development with **PHP and Laravel**, with **Vue.js** for frontend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build web applications, e-commerce platforms, Telegram bots, trading robots, automation tools, and RESTful APIs.
+
+Always learning, building, and improving my software engineering skills.
+
+### Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,laravel,vue,js,mysql,redis,docker,git,linux" />
+</p>
+
