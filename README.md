@@ -1,16 +1,16 @@
-# Amir Reza
+# Amirreza Eftekharzade
 
-### Web Developer | Backend-Focused
+### Web Developer
 
-I'm a web developer primarily focused on backend development with **PHP and Laravel**, with **Vue.js** for frontend development.
+I build modern web applications and bring complex ideas to life through code.
 
-I build web applications, e-commerce platforms, Telegram bots, trading robots, automation tools, and RESTful APIs.
+From e-commerce platforms and Telegram bots to trading systems and automation tools, I enjoy developing powerful backend solutions with **PHP** and crafting interactive experiences with **Vue.js**.
 
-Always learning, building, and improving my software engineering skills.
+Always exploring new technologies and building what's next.
 
 ### Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,vue,js,mysql,redis,docker,git,linux" />
+  <img src="https://skillicons.dev/icons?i=php,laravel,vue,mysql,redis,docker,git,linux" />
 </p>
 
